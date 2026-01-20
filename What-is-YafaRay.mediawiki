@@ -10,13 +10,14 @@
 </table>
 <h2><a name="definition"></a>What YafaRay is.</h2>
 <p>&nbsp;</p>
-<p><img src="https://web.archive.org/web/20190918214613im_/http://www.yafaray.org/sites/default/files/images/tutorials/guide/logo.png" class="mceItem" width="550" height="184"/></p>
-<p><em>YafaRay logo, created by <a href="https://web.archive.org/web/20190918214613/http://www.efedoce.com/" target="_blank">Javier Galán Rico</a> in 2005.</em></p>
+<p><img width="800" height="267" alt="imagen" src="https://github.com/user-attachments/assets/10dc0212-6cb4-468f-9219-d839efc5c496" /></p>
+<p><em>YafaRay logo, created by <a href="http://www.efedoce.com/" target="_blank">Javier Galán Rico</a> in 2005.</em></p>
 <p><strong>YafaRay</strong> is a free open-source montecarlo raytracer.</p>
 <p>Ray tracing is a rendering technique for generating an image by tracing the path of light through the 3D scene. This technique reproduces the behaviour of light and its effects on surfaces such as reflection and refraction, caustics and indirect lighting between diffuse surfaces.</p>
-<p>YafaRay usually works as add-on or plug-in to a 3D software to provide raytracing capabilities on demand though it can work as a stand-alone program as well. <a href="https://web.archive.org/web/20190918214613/http://www.blender.org/" target="_blank">Blender 3D</a> is the main host application of YafaRay at the moment but there are always on-going projects to add YafaRay support on other 3D packages and modellers.</p>
+<p>YafaRay usually works as add-on or plug-in to a 3D software to provide raytracing capabilities on demand though it can work as a stand-alone program as well. <a href="http://www.blender.org/" target="_blank">Blender 3D</a> is the main host application of YafaRay at the moment but there are always on-going projects to add YafaRay support on other 3D packages and modellers.</p>
 <p>YafaRay integration in Blender is fairly complete and stable but it should be always considered as a work in progress as Blender and YafaRay keep on evolving.&nbsp;</p>
-<p><img src="https://web.archive.org/web/20190918214613im_/http://www.yafaray.org/sites/default/files/images/generalscreen.jpg" width="274" height="650"/></p>
+
+<p><img width="374" height="886" alt="imagen" src="https://github.com/user-attachments/assets/1a9e2405-9502-4931-80f4-5c27295a71b5" /></p>
 <p>View of the YafaRay render settings window in Blender, February 2013.</p>
 <h2><a name="features"></a>YafaRay Features.</h2>
 <p>YafaRay main features are:</p>
@@ -123,8 +124,11 @@
 </tbody>
 </table>
 <p>By request from the Blender Community, YafRay was added as a Blender plugin from the 2.34 release on, in August 2004. Alejandro de Greef (eeshlo) coded most of the features in the late YafRay releases. At that time it was already evident that a code refactoring was necessary in order to add new advanced features to YafRay. The last YafRay release was the 0.0.9 version in Summer 2006.</p>
-<p><img src="https://web.archive.org/web/20190918214613im_/http://www.yafaray.org/sites/default/files/images/tutorials/guide/caurad_test.jpg" class="mceItem" width="300" height="225"/></p>
+
+<p><img width="640" height="480" alt="imagen" src="https://github.com/user-attachments/assets/49651fb2-804f-4808-93f8-a9f7a9fe1fdb" /></p>
+
 <p>One of the first YafRay renders by <strong>Jandro</strong>, circa 2001.</p>
 <p><strong>YafaRay</strong> is the result of rewriting the YafRay source code from scratch. Mathias Wein (Lynx) started to work on the new engine in December 2005. As a result of the rewriting and to make people aware that it was actually a completely new engine, the YafRay name was changed into YafaRay. Nobody knows for sure what the added 'a' stands for.</p>
-<p><img src="https://web.archive.org/web/20190918214613im_/http://www.yafaray.org/sites/default/files/images/tutorials/guide/bunny_ibl.jpg" class="mceItem" width="300" height="225"/></p>
+
+<p><img width="400" height="300" alt="imagen" src="https://github.com/user-attachments/assets/a1fc58f3-38d9-445b-8ef5-5a9cc7fa200c" /></p>
 <p>One of the first YafaRay renders by <strong>Lyxn3D</strong>, circa 2005.</p>
