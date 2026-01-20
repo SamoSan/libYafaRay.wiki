@@ -1,0 +1,130 @@
+<p><strong>Table of Content:</strong></p>
+<ul>
+<li><a href="#definition">What YafaRay is</a></li>
+<li><a href="#features">YafaRay Features</a></li>
+<li><a href="#history">Project History</a></li>
+</ul>
+</td>
+</tr>
+</tbody>
+</table>
+<h2><a name="definition"></a>What YafaRay is.</h2>
+<p>&nbsp;</p>
+<p><img src="https://web.archive.org/web/20190918214613im_/http://www.yafaray.org/sites/default/files/images/tutorials/guide/logo.png" class="mceItem" width="550" height="184"/></p>
+<p><em>YafaRay logo, created by <a href="https://web.archive.org/web/20190918214613/http://www.efedoce.com/" target="_blank">Javier Galán Rico</a> in 2005.</em></p>
+<p><strong>YafaRay</strong> is a free open-source montecarlo raytracer.</p>
+<p>Ray tracing is a rendering technique for generating an image by tracing the path of light through the 3D scene. This technique reproduces the behaviour of light and its effects on surfaces such as reflection and refraction, caustics and indirect lighting between diffuse surfaces.</p>
+<p>YafaRay usually works as add-on or plug-in to a 3D software to provide raytracing capabilities on demand though it can work as a stand-alone program as well. <a href="https://web.archive.org/web/20190918214613/http://www.blender.org/" target="_blank">Blender 3D</a> is the main host application of YafaRay at the moment but there are always on-going projects to add YafaRay support on other 3D packages and modellers.</p>
+<p>YafaRay integration in Blender is fairly complete and stable but it should be always considered as a work in progress as Blender and YafaRay keep on evolving.&nbsp;</p>
+<p><img src="https://web.archive.org/web/20190918214613im_/http://www.yafaray.org/sites/default/files/images/generalscreen.jpg" width="274" height="650"/></p>
+<p>View of the YafaRay render settings window in Blender, February 2013.</p>
+<h2><a name="features"></a>YafaRay Features.</h2>
+<p>YafaRay main features are:</p>
+<p style="padding-left: 30px;">Lights:</p>
+<blockquote style="padding-left: 30px;"><ul>
+<li>point</li>
+<li>spot light</li>
+<li>area light (rectangular, or parallelogram actually)</li>
+<li>mesh light (uses a triangle mesh as light source)</li>
+<li>sphere light</li>
+<li>directional (with optional radius)</li>
+<li>sunlight (basically a directional with incoming direction sampled from a cone)</li>
+<li>environment light (background), with importance sampling for efficient image-based lighting (even without GI)</li>
+</ul>
+</blockquote>
+<p style="padding-left: 30px;">Materials:</p>
+<blockquote style="padding-left: 30px;"><ul>
+<li>Multiple materials for a mesh.</li>
+<li>basic diffuse w. specular reflection, transparency and translucency, support for shader nodes on various properties</li>
+<li>diffuse+glossy material (Ashikhmin&amp;Shirley), Blinn or anisotropic microfacet distribution w. fresnel effect</li>
+<li>shader nodes support on diffuse+glossy color, glossiness and bump</li>
+<li>coated version of the above mentioned, adding specular reflection with fresnel effect (dielectric)</li>
+<li>basic glass (dielectric) material, with fresnel, filter, absorption and dispersion.</li>
+<li>emit material </li>
+<li>export of blender's texture layers as shader nodes</li>
+<li>blend material, using a blend value or a texture map.</li>
+</ul>
+</blockquote>
+<p style="padding-left: 30px;">Mapping:</p>
+<blockquote style="padding-left: 30px;"><ul>
+<li>Multiple textures for a shader.</li>
+<li>UV coordinates. </li>
+<li>Flat, cube, tube, sphere in global and relative coordinates.</li>
+<li>Blending modes.</li>
+<li>Stencil.</li>
+</ul>
+</blockquote>
+<p style="padding-left: 30px;">Textures:</p>
+<blockquote style="padding-left: 30px;"><ul>
+<li>Basic image textures (tga, jpeg, png, exr, hdr), </li>
+<li>Procedural textures: cloud, marble, wood, voronoi, musgrave, distorted noise and "RGB-cube".</li>
+</ul>
+</blockquote>
+<p style="padding-left: 30px;">Backgrounds:</p>
+<blockquote style="padding-left: 30px;"><ul>
+<li>Constant. </li>
+<li>Sunsky generator with sun light and sky light. </li>
+<li>Texture, Image-based Lighting.</li>
+<li>Simple gradient.</li>
+</ul>
+</blockquote>
+<p style="padding-left: 30px;">Cameras:</p>
+<blockquote style="padding-left: 30px;"><ul>
+<li>Perspective camera with raytraced DoF. </li>
+<li>Architect with raytraced DOF. </li>
+<li>Orthographic camera. </li>
+<li>Angular camera.</li>
+</ul>
+</blockquote>
+<p style="padding-left: 30px;">Surface integrators:</p>
+<blockquote style="padding-left: 30px;"><ul>
+<li>direct lighting with support for ambient occlusion and caustic photon maps</li>
+<li>path tracing</li>
+<li>photon mapping with final gather</li>
+<li>bi-directional path tracing</li>
+<li>stochastic progressive photon mapping</li>
+<li>Volume integrator</li>
+</ul>
+</blockquote>
+<p style="padding-left: 30px;">Volume rendering.</p>
+<p style="padding-left: 30px;">Antialiasing:</p>
+<blockquote style="padding-left: 30px;"><ul>
+<li>adaptive (simple color threshold based)</li>
+<li>variable size reconstruction filters (box, gauss and mitchell-netravali currently)</li>
+</ul>
+</blockquote>
+<p style="padding-left: 30px;">Transparent shadows.</p>
+<p style="padding-left: 30px;">Multithreaded rendering passes and radiance map creation.</p>
+<p style="padding-left: 30px;">Basic XML writing and reading (using libXML) for scenes (see YafaRayXML for specifications).</p>
+<p style="padding-left: 30px;">Plugin based.</p>
+<h2><a name="history"></a>Project History</h2>
+<p>The <strong>YafRay</strong> (Yet Another Free Raytracer) project was created in 2001 by Alejandro Conty Estévez and the first public release was in July 2002. It is worth noticing that YafRay was probably the first free open source raytracer, at least the first one with a relatively big user base. These are Jandro's recollections from those years:</p>
+<table border="0">
+<tbody>
+<tr>
+<td style="background-color: #f5f5dc;">
+<h1>YafRay</h1>
+<p><em class="emphasis">by  Alejandro Conty Estevez,  Chris Williamson,  Johnny Matthews. </em></p>
+<div class="section">
+<h1 class="section"><a name="yafray_intro"></a>Introduction</h1>
+<p><em class="emphasis">Relevant to Blender v2.31</em></p>
+<p><em class="emphasis">by Alejandro Conty Estevez, </em></p>
+<p>By the time I started working with YafRay, I was checking out some blender exporters like BMRT and Lightflow. While I was writing some exporting  and shading code, I began to be interested in how a raytracer could be written. So when the exams season was in full swing, I became bored (as weird as it may sound) and began to write the main program structure. Once I got a few test  renders, I put it off for a year, till the next summer. Then, I wrote the XML loader and YafRay, called "noname" by that moment, began to be an usable program.</p>
+<p>Alfredo joined the development almost at the same time. That was of great help. A month later a lot of necessary stuff, like acceleration, were finished and  Alfredo ported a lot of his code to YafRay. As the famous hemilight.</p>
+<p>Then Luis Fernando Ruiz, a friend of mine and classmate joined to give us a good web site. So we said good bye to that boring plain text web site. We also had the chance to see YafRay rendering on several computers concurrently when Luciano Campal wrote his hack to make YafRay able to work in a distributed way thanks to mosix. It was very exciting when we got access to  a 20 computers room for testing. Things started to look very promising when  Andrea came with Yable. An experimental export script for an experimental  renderer that resulted in a very long thread of cool images at elYsiun.  We saw the first nice images done with Blender and rendered with YafRay thanks to him.</p>
+<p>We didn't expect that boom. Neither Alfredo nor me. Of course it was the cool export script what was catching people, exporting easily from Blender to a  raytracer. We got very excited with all that support from the community. I  still get impressed by what people can do with a simple tool like this.</p>
+<p>Now more people are getting involved and helping. We begin to have a good documentation section and resources, most of which have been written by Chris Williamson. Basically, it's what you'll see in this chapter. But he is not the only one. YafRay is also getting very easy to use from Blender thanks to Johnny  Matthews. I think he spends almost every minute writing Extractor: a new export script for blender. It makes the exporting much more easy by getting  all the data directly from blender with nearly no user interaction.</p>
+<p>The current power of Extractor and its fast development point out that this  could be the future official export scheme for exporting from blender. Anyway, efforts are being made to write a built-in exporter in blender. Alfredo  contributed with a lot of shading compatibility code and did some experiments. So it seems we will be able to compare both python and built-in solutions at  some point.</p>
+<p>YafRay started as an experiment and still is. It's not finished and lacks a lot of features if you compare it with other render engines. I always think is not good enough and that it is hard to imagine what do people see in it. Since  people like it for some reason, we now want to really convert it into a full  rendering engine that deserves to be called "renderer". This will take some  time to have fun coding. We want to add what YafRay lacks (particles, effects, etc...) and to improve global illumination. But only Alfredo De Greef and me  are coding YafRay right now, so in order to keep the development up to an  acceptable rate, we should get more people to code, more developers. I hope  this happens sooner or later.</p>
+<p>Finally, I want to thank all the Blender community that supported this project. All those beautiful pictures are what really bring people to YafRay. Likewise, thanks to all the people who give ideas and thoughts on the forums to improve YafRay, and to Juan David G. Cobas for his very appreciated math support.</p>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+<p>By request from the Blender Community, YafRay was added as a Blender plugin from the 2.34 release on, in August 2004. Alejandro de Greef (eeshlo) coded most of the features in the late YafRay releases. At that time it was already evident that a code refactoring was necessary in order to add new advanced features to YafRay. The last YafRay release was the 0.0.9 version in Summer 2006.</p>
+<p><img src="https://web.archive.org/web/20190918214613im_/http://www.yafaray.org/sites/default/files/images/tutorials/guide/caurad_test.jpg" class="mceItem" width="300" height="225"/></p>
+<p>One of the first YafRay renders by <strong>Jandro</strong>, circa 2001.</p>
+<p><strong>YafaRay</strong> is the result of rewriting the YafRay source code from scratch. Mathias Wein (Lynx) started to work on the new engine in December 2005. As a result of the rewriting and to make people aware that it was actually a completely new engine, the YafRay name was changed into YafaRay. Nobody knows for sure what the added 'a' stands for.</p>
+<p><img src="https://web.archive.org/web/20190918214613im_/http://www.yafaray.org/sites/default/files/images/tutorials/guide/bunny_ibl.jpg" class="mceItem" width="300" height="225"/></p>
+<p>One of the first YafaRay renders by <strong>Lyxn3D</strong>, circa 2005.</p>
