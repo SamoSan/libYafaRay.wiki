@@ -1,9 +1,9 @@
 <p>Table of content:</p>
 <ul>
-<li><a href="[#outputworkflow](view-source:https://web.archive.org/web/20191125150504/http://www.yafaray.org/documentation/userguide/renderoutput260#outputworkflow)">General Workflow</a></li>
-<li><a href="[#linearworkflow](view-source:https://web.archive.org/web/20191125150504/http://www.yafaray.org/documentation/userguide/renderoutput260#linearworkflow)">Linear Workflow in YafaRay</a></li>
-<li><a href="[#optimallayout](view-source:https://web.archive.org/web/20191125150504/http://www.yafaray.org/documentation/userguide/renderoutput260#optimallayout)">Blender windows layout for optimal work</a></li>
-<li><a href="[#blendernodes](view-source:https://web.archive.org/web/20191125150504/http://www.yafaray.org/documentation/userguide/renderoutput260#blendernodes)">Working with Blender Compositing Nodes Editor</a></li>
+<li><a href="#outputworkflow">General Workflow</a></li>
+<li><a href="#linearworkflow">Linear Workflow in YafaRay</a></li>
+<li><a href="#optimallayout">Blender windows layout for optimal work</a></li>
+<li><a href="#blendernodes">Working with Blender Compositing Nodes Editor</a></li>
 </ul>
 </td>
 </tr>
