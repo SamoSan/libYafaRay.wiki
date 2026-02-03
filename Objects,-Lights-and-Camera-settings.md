@@ -245,7 +245,7 @@
 <p>A camera type useful to produce up to <span class="mainmenu"><span class="postbody">180 degree panoramas, like the ones produced by fish eye cameras. </span></span>Alternatively this camera type can be used to create a nice <a title="Perspective distortion (photography)" href="[http://en.wikipedia.org/wiki/Perspective_distortion_%28photography%29](view-source:http://en.wikipedia.org/wiki/Perspective_distortion_%28photography%29)">perspective distortion</a> in your renders. Results with this camera type are controlled by two factors: distance to the subject and <a href="[http://en.wikipedia.org/wiki/Angle_of_view](view-source:http://en.wikipedia.org/wiki/Angle_of_view)">angle of view</a>.</p>
 <p>&nbsp;</p>
 <div>
-<img width="425" height="351" alt="imagen" src="https://github.com/user-attachments/assets/db2601e0-e5e5-4d73-8d7d-9394329551d7" />
+<img width="425" height="351" alt="imagen" src="https://github.com/user-attachments/assets/bea2ff60-552e-4a88-be75-958910e9b912" />
 <br/>
 <div class="imgcaption">Angle of view of a camera</div>
 </div>
