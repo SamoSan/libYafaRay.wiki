@@ -104,10 +104,10 @@
 <tbody>
 <tr>
 <td style="background-color: #f5f5dc;">
-<h1>YafRay</h1>
+<strong>YafRay</strong>
 <p><em class="emphasis">by  Alejandro Conty Estevez,  Chris Williamson,  Johnny Matthews. </em></p>
 <div class="section">
-<h1 class="section"><a name="yafray_intro"></a>Introduction</h1>
+<strong>Introduction</strong>
 <p><em class="emphasis">Relevant to Blender v2.31</em></p>
 <p><em class="emphasis">by Alejandro Conty Estevez, </em></p>
 <p>By the time I started working with YafRay, I was checking out some blender exporters like BMRT and Lightflow. While I was writing some exporting  and shading code, I began to be interested in how a raytracer could be written. So when the exams season was in full swing, I became bored (as weird as it may sound) and began to write the main program structure. Once I got a few test  renders, I put it off for a year, till the next summer. Then, I wrote the XML loader and YafRay, called "noname" by that moment, began to be an usable program.</p>
