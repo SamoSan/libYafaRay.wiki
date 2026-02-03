@@ -51,7 +51,7 @@ Blender render pipeline.</p>
 <img width="1044" height="483" alt="imagen" src="https://github.com/user-attachments/assets/7e86dbe8-9531-42cd-ae4b-ed82c80ba101" />
 
 </p>
-<h2><a name="blendernodes"></a>Working with Blender Compositing Nodes Editor</h2>
+<h3><a name="blendernodes"></a>Working with Blender Compositing Nodes Editor</h3>
 <p><strong>Blender compositing nodes</strong> editor is a neutral tool that is intended to work with any kind of input, either from the render pipeline or image data sourced from the hard disk. The compositing nodes editor works always in linear high dynamic range mode, and it is a great open source tool for compositing and tonemapping work.<br/><br/>Users can load YafRay renders in the nodes compositor through the default <strong>Render Layers</strong> node. If you want to update automatically the nodes tree every time rendering is finished, <strong>Compositing</strong> option should be enabled in the Post Processing panel. You can load into the composition YafaRay renders from other scenes within the blend file as well as from the hard disk with the the node <strong>Add &gt;Input &gt;Image</strong>.</p>
 <p>
 <img width="992" height="786" alt="imagen" src="https://github.com/user-attachments/assets/56c8671c-65f4-40df-b710-772b3b3f1eb8" />
