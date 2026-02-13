@@ -259,7 +259,7 @@
 <tr>
 <td style="width: 250px;" valign="top" align="left">
 
-<img width="267" height="583" alt="imagen" src="https://github.com/user-attachments/assets/ee0e4bf6-8624-49e9-88f4-bfbcc89893f6" />
+<img width="467" height="583" alt="imagen" src="https://github.com/user-attachments/assets/ee0e4bf6-8624-49e9-88f4-bfbcc89893f6" />
 
 </td>
 <td valign="top" align="left">
@@ -287,7 +287,7 @@
 <tr>
 <td style="width: 250px;" valign="top" align="left">
 
-<img width="244" height="267" alt="imagen" src="https://github.com/user-attachments/assets/9b8aafd3-7767-43db-a3c6-8d46b4e34c7e" />
+<img width="444" height="267" alt="imagen" src="https://github.com/user-attachments/assets/9b8aafd3-7767-43db-a3c6-8d46b4e34c7e" />
 
 </td>
 <td valign="top" align="left">
@@ -319,7 +319,7 @@
 <tr>
 <td style="width: 250px;" valign="top" align="left">
 
-<img width="245" height="187" alt="imagen" src="https://github.com/user-attachments/assets/cffd9ac5-d09d-4ac1-a74e-77c1279426eb" />
+<img width="445" height="187" alt="imagen" src="https://github.com/user-attachments/assets/cffd9ac5-d09d-4ac1-a74e-77c1279426eb" />
 
 </td>
 <td valign="top" align="left">
@@ -364,7 +364,7 @@
 <tbody>
 <tr>
 <td style="width: 250px;" valign="top" align="left">
-<img width="750" height="267" alt="imagen" src="https://github.com/user-attachments/assets/185c7d63-6b08-41ee-b82c-e47defb5abb8" />
+<img width="950" height="267" alt="imagen" src="https://github.com/user-attachments/assets/185c7d63-6b08-41ee-b82c-e47defb5abb8" />
 
 </td>
 <td valign="top" align="left">
